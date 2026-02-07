@@ -1,0 +1,99 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(90deg, #0b0b0b, #1a1a1a);
+  border-bottom: 2px solid #1e90ff;
+  z-index: 1000;
+  transition: transform 0.35s ease;
+}
+
+.navbar-hide {
+  transform: translateY(-100%);
+}
+
+.navbar-inner {
+  max-width: 1400px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.nav-logo img {
+  height: 36px;
+}
+
+/* RIGHT SECTION */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  color: #bfc6ce;
+  font-size: 14px;
+}
+
+/* CONTACT */
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-item img {
+  width: 16px;
+  opacity: 0.85;
+}
+
+.contact-item span {
+  white-space: nowrap;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.menu span {
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.menu-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu-lines span {
+  width: 18px;
+  height: 2px;
+  background: #ffffff;
+}
+
+/* LET'S TALK BUTTON */
+.talk-btn {
+  padding: 12px 26px;
+  border-radius: 30px;
+  border: 1.5px solid #ff7a18;
+  background: transparent;
+  color: #ffffff;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.talk-btn:hover {
+  background: #ff7a18;
+  color: #000;
+}

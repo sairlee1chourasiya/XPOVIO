@@ -1,0 +1,112 @@
+.testimonial {
+  background: #000;
+  color: #fff;
+  padding: 100px 80px;
+  font-family: "Inter", sans-serif;
+}
+
+/* TITLE */
+.testimonial-title {
+  font-size: 64px;
+  font-weight: 800;
+  margin-bottom: 80px;
+}
+
+.testimonial-title span {
+  color: #ff7a18;
+}
+
+/* CONTENT */
+.testimonial-content {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* LEFT IMAGES */
+.testimonial-images {
+  display: flex;
+  gap: 30px;
+}
+
+.client-img {
+  width: 220px;
+  border-radius: 6px;
+}
+
+.client-img.faded {
+  opacity: 0.4;
+}
+
+/* RIGHT TEXT */
+.testimonial-text {
+  position: relative;
+}
+
+.quote-icon {
+  width: 40px;
+  margin-bottom: 20px;
+}
+
+.testimonial-text p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+.testimonial-text h4 {
+  margin: 0;
+}
+
+.role {
+  color: #ff7a18;
+  font-size: 13px;
+}
+
+/* ARROWS */
+.arrows {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.arrows button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #333;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* BRANDS */
+.brands {
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  opacity: 0.7;
+}
+
+.brands img {
+  height: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .testimonial-content {
+    grid-template-columns: 1fr;
+  }
+
+  .brands {
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+  }
+}
