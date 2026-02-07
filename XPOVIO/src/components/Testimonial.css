@@ -5,7 +5,7 @@
   font-family: "Inter", sans-serif;
 }
 
-/* TITLE */
+
 .testimonial-title {
   font-size: 64px;
   font-weight: 800;
@@ -16,7 +16,7 @@
   color: #ff7a18;
 }
 
-/* CONTENT */
+
 .testimonial-content {
   display: grid;
   grid-template-columns: 1fr 1.5fr;
@@ -24,7 +24,6 @@
   align-items: center;
 }
 
-/* LEFT IMAGES */
 .testimonial-images {
   display: flex;
   gap: 30px;
@@ -39,7 +38,7 @@
   opacity: 0.4;
 }
 
-/* RIGHT TEXT */
+
 .testimonial-text {
   position: relative;
 }
@@ -65,7 +64,7 @@
   font-size: 13px;
 }
 
-/* ARROWS */
+
 .arrows {
   position: absolute;
   right: 0;
@@ -85,7 +84,7 @@
   cursor: pointer;
 }
 
-/* BRANDS */
+
 .brands {
   margin-top: 100px;
   display: flex;
@@ -98,7 +97,7 @@
   height: 40px;
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 1024px) {
   .testimonial-content {
     grid-template-columns: 1fr;

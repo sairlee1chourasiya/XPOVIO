@@ -8,7 +8,7 @@
   font-family: "Inter", sans-serif;
 }
 
-/* Tag */
+
 .working-tag {
   display: inline-block;
   border: 1px solid rgba(255,255,255,0.25);
@@ -18,14 +18,14 @@
   margin-bottom: 20px;
 }
 
-/* Title */
+
 .title {
   font-size: 56px;
   font-weight: 600;
   margin-bottom: 120px;
 }
 
-/* Right description */
+
 .work-description {
   position: absolute;
   top: 135px;
@@ -36,7 +36,7 @@
   color: rgba(255,255,255,0.65);
 }
 
-/* Steps */
+
 .steps-wrapper {
   display: flex;
   gap: 70px;
@@ -49,12 +49,12 @@
   align-items: center;
 }
 
-/* Waterfall offsets */
+
 .offset-0 { margin-top: 0; }
 .offset-1 { margin-top: 50px; }
 .offset-2 { margin-top: 100px; }
 
-/* Percent bubbles */
+
 .percent {
   position: absolute;
   top: -34px;
@@ -71,7 +71,7 @@
   opacity: 0.55;
 }
 
-/* Image pill */
+
 .image-pill {
   width: 300px;
   height: 150px;
@@ -85,7 +85,7 @@
   object-fit: cover;
 }
 
-/* Half image */
+
 .image-pill.half {
   height: 75px;
   border-radius: 0 0 90px 90px;
@@ -95,14 +95,13 @@
   object-position: bottom;
 }
 
-/* Fourth image position */
+
 .fourth-step {
   position: absolute;
   right: 290px;
   bottom: 180px;
 }
 
-/* Buttons */
 .step-btn {
   margin-top: 24px;
   padding: 14px 34px;
@@ -119,7 +118,7 @@
   color: #000;
 }
 
-/* 100% Progress */
+
 .final-progress {
   position: absolute;
   right: 150px;
@@ -150,7 +149,7 @@
   justify-content: center;
 }
 
-/* Circle + Arrow */
+
 .right-ui {
   position: absolute;
   right: 90px;
@@ -173,7 +172,7 @@
   transform: translate(-50%, -50%);
 }
 
-/* Responsive */
+
 @media (max-width: 1200px) {
   .right-ui,
   .final-progress,

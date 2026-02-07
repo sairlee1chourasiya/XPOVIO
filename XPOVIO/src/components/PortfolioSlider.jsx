@@ -8,7 +8,7 @@ const images = [
 ];
 
 function PortfolioSlider() {
-  const [active, setActive] = useState(1); // center image active
+  const [active, setActive] = useState(1); 
 
   const prev = () => {
     setActive((prev) => (prev === 0 ? images.length - 1 : prev - 1));
@@ -25,12 +25,12 @@ function PortfolioSlider() {
       </div>
 
       <div className="portfolio-slider">
-        {/* Left Arrow */}
+        {}
         <button className="slider-btn left" onClick={prev}>
           &#10094;
         </button>
 
-        {/* Images */}
+        {}
         <div className="slider-track">
           {images.map((img, i) => (
             <div
@@ -49,7 +49,7 @@ function PortfolioSlider() {
           ))}
         </div>
 
-        {/* Right Arrow */}
+        {}
         <button className="slider-btn right" onClick={next}>
           &#10095;
         </button>

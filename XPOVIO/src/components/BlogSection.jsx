@@ -1,7 +1,7 @@
 import React from "react";
 import "./BlogSection.css";
 
-// PNG images
+
 import handImage from "../assets/blog-hand.png";
 import ctaBg from "../assets/cta-bg.png";
 
@@ -28,15 +28,15 @@ const blogs = [
 const BlogSection = () => {
   return (
     <section className="blog">
-      {/* HEADER */}
+      {}
       <div className="blog-header">
         <span className="pill">NEWS & BLOG ↗</span>
         <h2>What's New In Blog</h2>
       </div>
 
-      {/* CONTENT */}
+      {}
       <div className="blog-content">
-        {/* LEFT */}
+        {}
         <div className="blog-list">
           {blogs.map((item, index) => (
             <div key={index} className="blog-item">
@@ -49,13 +49,13 @@ const BlogSection = () => {
           ))}
         </div>
 
-        {/* RIGHT IMAGE */}
+        {}
         <div className="blog-image">
           <img src={handImage} alt="Blog Hand" />
         </div>
       </div>
 
-      {/* CTA with background image */}
+      {}
       <div
         className="cta"
         style={{ backgroundImage: `url(${ctaBg})` }}

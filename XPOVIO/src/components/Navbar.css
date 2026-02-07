@@ -24,12 +24,12 @@
   justify-content: space-between;
 }
 
-/* LOGO */
+
 .nav-logo img {
   height: 36px;
 }
 
-/* RIGHT SECTION */
+
 .nav-right {
   display: flex;
   align-items: center;
@@ -38,7 +38,7 @@
   font-size: 14px;
 }
 
-/* CONTACT */
+
 .contact-item {
   display: flex;
   align-items: center;
@@ -54,7 +54,7 @@
   white-space: nowrap;
 }
 
-/* MENU */
+
 .menu {
   display: flex;
   align-items: center;
@@ -80,7 +80,7 @@
   background: #ffffff;
 }
 
-/* LET'S TALK BUTTON */
+
 .talk-btn {
   padding: 12px 26px;
   border-radius: 30px;

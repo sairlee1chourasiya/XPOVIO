@@ -5,7 +5,7 @@
   font-family: "Inter", sans-serif;
 }
 
-/* HEADER */
+
 .blog-header {
   text-align: center;
   margin-bottom: 60px;
@@ -24,7 +24,7 @@
   font-size: 48px;
 }
 
-/* CONTENT */
+
 .blog-content {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
@@ -59,13 +59,13 @@
   color: #aaa;
 }
 
-/* BLOG IMAGE */
+
 .blog-image img {
   width: 100%;
   border-radius: 8px;
 }
 
-/* CTA */
+
 .cta {
   margin-top: 100px;
   padding: 60px;
@@ -118,14 +118,14 @@
   cursor: pointer;
 }
 
-/* NEXT PAGE */
+
 .next-page {
   margin-top: 80px;
   text-align: center;
   color: #ff7a18;
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 1024px) {
   .blog-content {
     grid-template-columns: 1fr;

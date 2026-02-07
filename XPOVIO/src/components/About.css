@@ -10,7 +10,7 @@
   display: flex;
 }
 
-/* ================= LEFT ================= */
+
 
 .left {
   position: relative;
@@ -40,7 +40,7 @@
   z-index: 2;
 }
 
-/* GLASS CARD */
+
 .glass-box {
   position: absolute;
   top: 40px;
@@ -59,7 +59,7 @@
   color: #ff7a00;
 }
 
-/* DECOR */
+
 .arrow {
   position: absolute;
   width: 26px;
@@ -98,7 +98,7 @@
   right: -42px;
 }
 
-/* ================= RIGHT ================= */
+
 
 .right {
   width: 520px;
@@ -118,7 +118,7 @@
   margin-bottom: 40px;
 }
 
-/* STATS */
+
 .stats {
   display: flex;
   gap: 46px;
@@ -135,7 +135,7 @@
   color: #aaa;
 }
 
-/* ACTIONS */
+
 .actions {
   display: flex;
   align-items: center;

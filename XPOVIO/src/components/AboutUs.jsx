@@ -1,6 +1,6 @@
 import React from "react";
 import "./AboutUs.css";
-import hqImage from "../assets/hq.jpg"; // replace with your image path
+import hqImage from "../assets/hq.jpg"; 
 
 const locations = [
   {
@@ -57,7 +57,7 @@ const AboutUs = () => {
           </a>
         </div>
 
-        {/* Locations */}
+        {}
         <div className="locations">
           {locations.map((item, index) => (
             <div key={index} className="location-card">

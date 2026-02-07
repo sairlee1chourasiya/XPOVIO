@@ -25,14 +25,14 @@
   cursor: pointer;
 }
 
-/* LAYOUT */
+
 .services-layout {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
   gap: 80px;
 }
 
-/* LEFT */
+
 .service-row {
   display: flex;
   justify-content: space-between;
@@ -68,7 +68,7 @@
   color: #ff7a00;
 }
 
-/* RIGHT */
+
 .services-right {
   position: relative;
   padding-top: 40px;

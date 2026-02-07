@@ -1,11 +1,11 @@
 import React from "react";
 import "./Testimonial.css";
 
-// people
+
 import male from "../assets/male.png";
 import female from "../assets/female.png";
 
-// icons & logos
+
 import quote from "../assets/quote.png";
 import lorem from "../assets/lorem.png";
 import dolors from "../assets/dolors.png";
@@ -17,20 +17,20 @@ import varius from "../assets/varius.png";
 const Testimonial = () => {
   return (
     <section className="testimonial">
-      {/* TITLE */}
+      {}
       <h2 className="testimonial-title">
         CLIENT&apos;S TESTIMONIAL <span>↘</span>
       </h2>
 
-      {/* MAIN CONTENT */}
+      {}
       <div className="testimonial-content">
-        {/* LEFT IMAGES */}
+        {}
         <div className="testimonial-images">
           <img src={female} alt="Female Client" className="client-img faded" />
           <img src={male} alt="Male Client" className="client-img active" />
         </div>
 
-        {/* RIGHT TEXT */}
+        {}
         <div className="testimonial-text">
           <img src={quote} alt="Quote" className="quote-icon" />
 
@@ -51,7 +51,7 @@ const Testimonial = () => {
         </div>
       </div>
 
-      {/* BRAND LOGOS */}
+      {}
       <div className="brands">
         <img src={lorem} alt="lorem" />
         <img src={dolors} alt="dolors" />

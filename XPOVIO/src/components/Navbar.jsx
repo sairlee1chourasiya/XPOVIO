@@ -32,7 +32,7 @@ const Navbar = () => {
           <img src={logo} alt="Xpovio Logo" />
         </div>
 
-        {/* Right Section */}
+        {}
         <div className="nav-right">
 
           <div className="contact-item">
